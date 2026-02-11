@@ -1,0 +1,7 @@
+{
+  "name": "LedgerRoom",
+  "description": "A silent, camera-based virtual study hall exclusively for Chartered Accountancy (CA) students. Designed for discipline and consistency.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
